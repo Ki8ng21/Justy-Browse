@@ -1,1 +1,1 @@
-# JBrowse
+# Browse

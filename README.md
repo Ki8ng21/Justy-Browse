@@ -1,1 +1,1 @@
-# Justy-Browse
+# JBrowse
